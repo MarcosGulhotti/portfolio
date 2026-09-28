@@ -81,7 +81,6 @@ export const site = {
     pt: "/CV-Marcos-Vinicius-Gulhotti-BR.pdf",
     en: "/CV-Marcos-Vinicius-Gulhotti-Senior.pdf",
   },
-  hasCv: true,
 } as const;
 
 /** Core stack shown as a quiet floating band on the home page */

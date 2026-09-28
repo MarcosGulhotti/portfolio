@@ -136,19 +136,13 @@ export function Hero({
         >
           {dict.hero.contact}
         </Link>
-        {site.hasCv ? (
-          <a
-            href={site.cvPath[locale]}
-            download
-            className="inline-flex items-center justify-center rounded-[6px] border border-hairline px-5 py-3 text-sm font-medium text-ink transition-colors hover:bg-surface"
-          >
-            {dict.hero.downloadCv}
-          </a>
-        ) : (
-          <span className="inline-flex items-center justify-center rounded-[6px] border border-hairline px-5 py-3 text-sm text-muted">
-            {dict.hero.cvUnavailable}
-          </span>
-        )}
+        <a
+          href={site.cvPath[locale]}
+          download
+          className="inline-flex items-center justify-center rounded-[6px] border border-hairline px-5 py-3 text-sm font-medium text-ink transition-colors hover:bg-surface"
+        >
+          {dict.hero.downloadCv}
+        </a>
       </div>
     </section>
   );

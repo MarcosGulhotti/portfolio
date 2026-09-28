@@ -28,7 +28,6 @@ export const dict = {
     contact: "Get in touch",
     downloadCv: "Download resume",
     viewCv: "View resume",
-    cvUnavailable: "Resume coming soon",
   },
   stack: {
     title: "Core stack",

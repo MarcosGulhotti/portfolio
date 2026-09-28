@@ -75,32 +75,28 @@ export default async function ContactPage({
           <span className="font-mono text-xs uppercase tracking-[0.08em] text-muted">
             {dict.contact.cv}
           </span>
-          {site.hasCv ? (
-            <span className="inline-flex items-center gap-2 text-ink">
-              <a
-                href={site.cvPath[locale]}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="group inline-flex items-center gap-1.5 transition-colors hover:text-accent"
-              >
-                {dict.hero.viewCv}
-                <LinkIcon />
-              </a>
-              <span aria-hidden className="text-muted opacity-40">
-                |
-              </span>
-              <a
-                href={site.cvPath[locale]}
-                download
-                className="group inline-flex items-center gap-1.5 transition-colors hover:text-accent"
-              >
-                {dict.hero.downloadCv}
-                <LinkIcon />
-              </a>
+          <span className="inline-flex items-center gap-2 text-ink">
+            <a
+              href={site.cvPath[locale]}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="group inline-flex items-center gap-1.5 transition-colors hover:text-accent"
+            >
+              {dict.hero.viewCv}
+              <LinkIcon />
+            </a>
+            <span aria-hidden className="text-muted opacity-40">
+              |
             </span>
-          ) : (
-            <span className="text-muted">{dict.contact.unavailable}</span>
-          )}
+            <a
+              href={site.cvPath[locale]}
+              download
+              className="group inline-flex items-center gap-1.5 transition-colors hover:text-accent"
+            >
+              {dict.hero.downloadCv}
+              <LinkIcon />
+            </a>
+          </span>
         </li>
       </ul>
     </section>
