@@ -78,7 +78,7 @@ export default async function ContactPage({
           {site.hasCv ? (
             <span className="inline-flex items-center gap-2 text-ink">
               <a
-                href={site.cvViewUrl}
+                href={site.cvPath[locale]}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="group inline-flex items-center gap-1.5 transition-colors hover:text-accent"
@@ -90,7 +90,7 @@ export default async function ContactPage({
                 |
               </span>
               <a
-                href={site.cvPath}
+                href={site.cvPath[locale]}
                 download
                 className="group inline-flex items-center gap-1.5 transition-colors hover:text-accent"
               >

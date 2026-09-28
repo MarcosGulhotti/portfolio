@@ -138,7 +138,7 @@ export function Hero({
         </Link>
         {site.hasCv ? (
           <a
-            href={site.cvPath}
+            href={site.cvPath[locale]}
             download
             className="inline-flex items-center justify-center rounded-[6px] border border-hairline px-5 py-3 text-sm font-medium text-ink transition-colors hover:bg-surface"
           >

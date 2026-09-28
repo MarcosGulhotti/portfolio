@@ -1,7 +1,8 @@
 import Link from "next/link";
 import { withLocale, type Dictionary, type Locale } from "@/i18n/config";
 import {
-  getFeaturedProjects,
+  featuredProjectIds,
+  getProjectsByIds,
   projects,
   type Project,
 } from "@/content/site";
@@ -18,7 +19,9 @@ export function ProjectList({
   featuredOnly?: boolean;
   showViewAll?: boolean;
 }) {
-  const items = featuredOnly ? getFeaturedProjects() : projects;
+  const items = featuredOnly
+    ? getProjectsByIds(featuredProjectIds)
+    : projects;
   const hasSynthetic = projects.some((item) => item.synthetic);
 
   return (

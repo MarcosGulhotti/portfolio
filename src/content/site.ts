@@ -7,20 +7,15 @@ export type Experience = {
   period: LocalizedText;
   summary: LocalizedText;
   current?: boolean;
-  /** Project ids listed under this experience entry */
   projectIds?: string[];
   /** Marks placeholder/demo entries shown with a disclosure note */
   synthetic?: boolean;
 };
 
 export type ProjectCaseStudy = {
-  /** Longer narrative for the project detail page */
   overview: LocalizedText[];
-  /** Ownership / contribution on the project */
   role: LocalizedText;
-  /** Concrete deliverables and product areas */
   highlights: LocalizedText[];
-  /** Technical or process notes worth showing recruiters and clients */
   notes: LocalizedText[];
 };
 
@@ -42,7 +37,6 @@ export type Project = {
   tags: string[];
   /** Detail-page content beyond the list summary */
   caseStudy: ProjectCaseStudy;
-  /** Product screenshots for the case-study gallery */
   gallery?: ProjectGallerySlide[];
   /** Brand mark only — not a product screenshot; keep visually secondary */
   logo?: string;
@@ -54,7 +48,6 @@ export type Project = {
   synthetic?: boolean;
   /** Independent client work (not under a company role) */
   freelance?: boolean;
-  /** Public live URL when the product is available to visit */
   url?: string;
 };
 
@@ -63,7 +56,6 @@ export type StackItem = {
   name: string;
   /** Percent positions inside the compact floating band */
   position: { top: string; left: string };
-  /** Soft float variance */
   motion: { duration: number; delay: number; y: number; x: number };
 };
 
@@ -85,9 +77,10 @@ export const site = {
   email: "marcosgulhotti.dev@gmail.com",
   linkedin: "https://www.linkedin.com/in/marcosviniciusgulhotti/",
   whatsapp: "https://wa.me/5544998655217",
-  cvPath: "/cv.pdf",
-  cvViewUrl:
-    "https://drive.google.com/file/d/1wDLjqf1P0jf_RroXw-5sSL7DzIqdulLe/view?usp=sharing",
+  cvPath: {
+    pt: "/CV-Marcos-Vinicius-Gulhotti-BR.pdf",
+    en: "/CV-Marcos-Vinicius-Gulhotti-Senior.pdf",
+  },
   hasCv: true,
 } as const;
 
@@ -305,8 +298,8 @@ export const projects: Project[] = [
       {
         src: "/photos/liore/dashboard.png",
         alt: {
-          pt: "Dashboard inicial da Liore com métricas do dia e lista de agendamentos",
-          en: "Liore home dashboard with daily metrics and today's appointments list",
+          pt: "Início da Liore com métricas do dia, agendamentos e aniversariantes",
+          en: "Liore home with daily metrics, today's appointments, and birthdays",
         },
         caption: {
           pt: "Início, visão operacional do dia",
@@ -314,21 +307,43 @@ export const projects: Project[] = [
         },
       },
       {
-        src: "/photos/liore/schedule.png",
+        src: "/photos/liore/professionals.png",
         alt: {
-          pt: "Agenda semanal da Liore com blocos de consulta coloridos por horário",
-          en: "Liore weekly calendar with color-coded appointment blocks",
+          pt: "Lista de profissionais da Liore com função, contato e vínculos",
+          en: "Liore professionals list with role, contact, and linked records",
         },
         caption: {
-          pt: "Agenda, calendário semanal",
-          en: "Schedule, weekly calendar",
+          pt: "Profissionais, equipe e funções",
+          en: "Professionals, team and roles",
+        },
+      },
+      {
+        src: "/photos/liore/schedule.png",
+        alt: {
+          pt: "Agenda semanal da Liore pela manhã, com consultas coloridas por horário",
+          en: "Liore weekly morning calendar with color-coded appointment blocks",
+        },
+        caption: {
+          pt: "Agenda, calendário da manhã",
+          en: "Schedule, morning calendar",
+        },
+      },
+      {
+        src: "/photos/liore/schedule-afternoon.png",
+        alt: {
+          pt: "Agenda semanal da Liore à tarde, com consultas e retornos até o fim do expediente",
+          en: "Liore weekly afternoon calendar with visits and follow-ups through the end of the day",
+        },
+        caption: {
+          pt: "Agenda, calendário da tarde",
+          en: "Schedule, afternoon calendar",
         },
       },
       {
         src: "/photos/liore/patients.png",
         alt: {
-          pt: "Lista de pacientes da Liore com filtros, status e paginação",
-          en: "Liore patients list with filters, status badges, and pagination",
+          pt: "Lista de pacientes da Liore com busca, status e paginação",
+          en: "Liore patients list with search, status, and pagination",
         },
         caption: {
           pt: "Pacientes, busca e gestão",
@@ -336,10 +351,21 @@ export const projects: Project[] = [
         },
       },
       {
+        src: "/photos/liore/patient.png",
+        alt: {
+          pt: "Resumo do paciente na Liore com cadastro, próxima consulta e atividade clínica",
+          en: "Liore patient summary with registry, next visit, and clinical activity",
+        },
+        caption: {
+          pt: "Paciente, resumo clínico",
+          en: "Patient, clinical summary",
+        },
+      },
+      {
         src: "/photos/liore/profile.png",
         alt: {
-          pt: "Perfil profissional na Liore com dados cadastrais e tags de recomendação",
-          en: "Liore professional profile with registry fields and recommendation tags",
+          pt: "Perfil do profissional na Liore com identificação, contato e tags de recomendação",
+          en: "Liore professional profile with identity, contact, and recommendation tags",
         },
         caption: {
           pt: "Perfil, cadastro e tags",
@@ -347,10 +373,21 @@ export const projects: Project[] = [
         },
       },
       {
+        src: "/photos/liore/finance.png",
+        alt: {
+          pt: "Recebimentos da Liore com valores, status de pagamento e exportação",
+          en: "Liore receipts with amounts, payment status, and export actions",
+        },
+        caption: {
+          pt: "Recebimentos, financeiro da clínica",
+          en: "Receipts, clinic finance",
+        },
+      },
+      {
         src: "/photos/liore/meal-plan.png",
         alt: {
           pt: "Plano alimentar na Liore com refeições, macros e gráfico de distribuição",
-          en: "Liore meal plan view with meals, macros, and distribution chart",
+          en: "Liore meal plan with meals, macros, and a distribution chart",
         },
         caption: {
           pt: "Plano alimentar, macros e refeições",
@@ -358,14 +395,58 @@ export const projects: Project[] = [
         },
       },
       {
-        src: "/photos/liore/finance.png",
+        src: "/photos/liore/modal-patient.png",
         alt: {
-          pt: "Tela de recebimentos da Liore com tabela de pagamentos pendentes",
-          en: "Liore receipts screen with pending payments table",
+          pt: "Modal de novo paciente na Liore com dados, contato e perfil",
+          en: "Liore new patient dialog with identity, contact, and profile fields",
         },
         caption: {
-          pt: "Recebimentos, financeiro da clínica",
-          en: "Receipts, clinic finance",
+          pt: "Novo paciente, cadastro em etapas",
+          en: "New patient, stepped registration",
+        },
+      },
+      {
+        src: "/photos/liore/modal-schedule.png",
+        alt: {
+          pt: "Modal de novo agendamento na Liore com tipo de consulta, situação e horário",
+          en: "Liore new appointment dialog with visit type, status, and time",
+        },
+        caption: {
+          pt: "Novo agendamento, consulta e horário",
+          en: "New appointment, visit and time",
+        },
+      },
+      {
+        src: "/photos/liore/modal-professional.png",
+        alt: {
+          pt: "Modal de novo profissional na Liore com função, dados pessoais e contato",
+          en: "Liore new professional dialog with role, personal details, and contact",
+        },
+        caption: {
+          pt: "Novo profissional, função e dados",
+          en: "New professional, role and details",
+        },
+      },
+      {
+        src: "/photos/liore/modal-calendar.png",
+        alt: {
+          pt: "Configurações do calendário da Liore com duração da consulta e horários de atendimento",
+          en: "Liore calendar settings with default visit length and clinic hours",
+        },
+        caption: {
+          pt: "Agenda, horários de atendimento",
+          en: "Schedule, clinic hours",
+        },
+      },
+      {
+        src: "/photos/liore/modal-record.png",
+        alt: {
+          pt: "Prontuário da Liore com editor de texto sobre o resumo do paciente",
+          en: "Liore clinical record editor over the patient summary",
+        },
+        caption: {
+          pt: "Prontuário, registro clínico",
+          en: "Clinical record, visit notes",
         },
       },
     ],
@@ -713,6 +794,3 @@ export function getProjectsByIds(ids: readonly string[]): Project[] {
   });
 }
 
-export function getFeaturedProjects(): Project[] {
-  return getProjectsByIds(featuredProjectIds);
-}
