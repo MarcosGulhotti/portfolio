@@ -79,7 +79,7 @@ export const site = {
   whatsapp: "https://wa.me/5544998655217",
   cvPath: {
     pt: "/CV-Marcos-Vinicius-Gulhotti-BR.pdf",
-    en: "/CV-Marcos-Vinicius-Gulhotti-Senior.pdf",
+    en: "/CV-Marcos-Gulhotti-Senior.pdf",
   },
 } as const;
 
