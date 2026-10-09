@@ -5,6 +5,7 @@ import { motion, useReducedMotion } from "motion/react";
 import {
   SiDocker,
   SiExpo,
+  SiExpress,
   SiGraphql,
   SiJest,
   SiMongodb,
@@ -25,6 +26,7 @@ const icons: Record<(typeof stack)[number]["id"], IconType> = {
   nextjs: SiNextdotjs,
   typescript: SiTypescript,
   expo: SiExpo,
+  express: SiExpress,
   tailwind: SiTailwindcss,
   nodejs: SiNodedotjs,
   nestjs: SiNestjs,

@@ -2,7 +2,7 @@ export const dict = {
   meta: {
     title: "Marcos Gulhotti · Engenheiro de Software Sênior",
     description:
-      "Portfólio de Marcos Vinícius Gulhotti, Engenheiro de Software Sênior especializado em React, TypeScript, Next.js e arquiteturas de micro-frontends para produtos web escaláveis.",
+      "Portfólio de Marcos Vinícius Gulhotti, Engenheiro de Software Sênior com 6 anos em React, TypeScript, Next.js, Node.js e React Native. Sistemas distribuídos, gestão interna, e-commerce e saúde.",
   },
   nav: {
     work: "Projetos",
@@ -23,7 +23,7 @@ export const dict = {
   hero: {
     headline: "Produtos que saem do papel.",
     subhead:
-      "Engenharia de software com React, Next.js, TypeScript e Node.js, da arquitetura à entrega.",
+      "Seis anos com React, Next.js, TypeScript, Node.js e React Native, da arquitetura à entrega.",
     available: "Disponível para oportunidades",
     contact: "Entrar em contato",
     downloadCv: "Baixar currículo",
@@ -38,7 +38,7 @@ export const dict = {
     title: "Experiência profissional",
     projects: "Projetos",
     syntheticNote:
-      "Mais de 5 anos desenvolvendo aplicações web e mobile em ambientes corporativos e produtos digitais.",
+      "Seis anos desenvolvendo aplicações web e mobile em ambientes corporativos e produtos digitais.",
   },
   work: {
     title: "Projetos selecionados",
@@ -65,11 +65,11 @@ export const dict = {
   },
   about: {
     title: "Sobre",
-    lead: "Engenheiro de Software Sênior com mais de 5 anos construindo soluções web escaláveis e liderando arquiteturas de micro-frontends para plataformas de e-commerce globais. Especializado em React, TypeScript e Next.js para entregar aplicações de alta performance que impulsionam o crescimento do negócio. Resultados recentes incluem 30% de melhoria de performance via otimização de micro-frontends na Abercrombie & Fitch, 30+ micro-frontends em sistemas de varejo em larga escala, e produtos digitais ponta a ponta como freelancer, de plataformas de gestão clínica a sites imobiliários. Atuo full stack com React, Next.js, TypeScript, Node.js e MongoDB, de empresas Fortune 500 a startups de saúde.",
+    lead: "Engenheiro de Software com 6 anos de experiência em aplicações web e mobile com React, TypeScript, Next.js, Node.js e React Native. Trabalho em ambientes enterprise: sistemas distribuídos, plataformas internas de gestão, e-commerce e saúde. Meu foco é arquitetura de frontend, componentes, integração de APIs e system design, com ownership da implementação à entrega.",
     domainsLabel: "Domínios",
     domains: [
       "E-commerce",
-      "Micro-frontends",
+      "Sistemas distribuídos",
       "Saúde",
       "Enterprise",
       "EdTech",
@@ -79,31 +79,44 @@ export const dict = {
       "React",
       "TypeScript",
       "Next.js",
-      "Node.js",
-      "MongoDB",
-      "GraphQL",
       "React Native",
+      "Node.js",
+      "NestJS",
+      "GraphQL",
+      "MongoDB",
+      "SQL",
       "Jest",
       "Docker",
       "Vercel",
+      "GitHub Actions",
     ],
+    languagesLabel: "Idiomas",
+    languages: ["Português · Nativo", "Inglês · Profissional"],
+    educationLabel: "Formação",
+    education: ["Full Stack · Kenzie Academy Brasil · 2021"],
+    toolsLabel: "Ferramentas de IA",
+    tools: ["GitHub Copilot", "Cursor", "Claude", "ChatGPT"],
     pathLabel: "Trajetória",
     chapters: [
       {
         label: "Liore",
-        body: "Como freelancer, arquitetei e entreguei produtos digitais completos da concepção ao deploy: frontend, backend, integrações e infraestrutura. Como único desenvolvedor, construí uma plataforma complexa de gestão clínica com agenda, prontuários, acompanhamento nutricional, módulos financeiros e fluxos com papéis de acesso, além de um site imobiliário de alta performance com otimização de SEO. Stack: React, Next.js, TypeScript, Node.js, MongoDB, Tailwind CSS e Vercel.",
+        body: "Como Engenheiro de Software Sênior freelance, construí do zero o sistema interno de gestão da plataforma médica. Modelei o MongoDB com Mongoose, implementei APIs REST com JWT e controle de acesso por papel, regras de servidor para agenda e permissões, e notificações em tempo real com Pusher. A interface em Next.js e TypeScript cobre pacientes, médicos, consultas, pagamentos e fluxos administrativos. Deploy na Vercel.",
+      },
+      {
+        label: "Kyle Real Estate",
+        body: "Como Engenheiro de Software Sênior freelance, construí o site do zero com Next.js, TypeScript e Node.js. Defini a arquitetura, componentes reutilizáveis, validação, integração de APIs e regras de negócio das listagens, com uma interface responsiva para quem busca imóveis.",
       },
       {
         label: "Abercrombie & Fitch",
-        body: "Como Engenheiro de Software Sênior, co-projetei e desenvolvi uma plataforma de orquestração de micro-frontends para um e-commerce de larga escala, contribuindo para 30% de melhoria de performance em plataformas globais com Next.js e TypeScript. Antes, como Engenheiro de Software, ajudei a construir uma suíte de gestão com 30+ microsserviços em arquitetura distribuída, modernizei projetos legados, padronizei práticas de desenvolvimento e mantive documentação de APIs e interfaces. Stack: React, TypeScript, Next.js, Vite, GraphQL, Jest, Storybook, Docker e Podman.",
+        body: "Como Engenheiro de Software Sênior, fui lead de frontend no pod: orientei desenvolvedores e liderei quatro SPAs internas. Contribuí para a criação e padronização de mais de 30 microsserviços, migrei aplicações JavaScript legadas para TypeScript e Vite, mantive bibliotecas internas e participei da transição do e-commerce de Java para Next.js. No dia a dia usei GitHub Copilot, Cursor, Claude e ChatGPT. Stack: React, TypeScript, Node.js, GraphQL, Vite, Jest e Next.js.",
       },
       {
         label: "ConectaDoc",
-        body: "Na ConectaDoc, liderei o desenvolvimento técnico de uma aplicação de saúde usada por clientes internacionais, entregando melhorias que elevaram a experiência do usuário. Participei de decisões técnicas e de design de sistema, fortaleci segurança e integridade de dados com boas práticas e conformidade, e atuei com React, React Native, TypeScript, JavaScript e Jest.",
+        body: "Como Engenheiro de Software Júnior, migrei o site da empresa para React e TypeScript, desenvolvi aplicativos mobile white-label em React Native para marcas parceiras e integrei as interfaces às APIs. Participei de decisões técnicas com stakeholders e cuidei de qualidade, refactor e estabilidade.",
       },
       {
         label: "Kenzie Academy Brasil",
-        body: "Como Peer Coach na Kenzie Academy Brasil, ofereci mentoria técnica e suporte a resolução de problemas para outros desenvolvedores, elevando resultados de aprendizado. Avaliei e revisei tarefas em JavaScript, TypeScript, HTML, CSS e React, e acompanhei o progresso dos alunos ao longo do programa.",
+        body: "Como Mentor Técnico, orientei alunos de desenvolvimento full stack em JavaScript, React, Node.js e boas práticas. Criei tarefas e projetos do zero em React, TypeScript, JavaScript, Node.js e Python, e revisei código com feedback de qualidade, lógica e legibilidade.",
       },
     ],
     closing:

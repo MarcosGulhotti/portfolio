@@ -2,7 +2,7 @@ export const dict = {
   meta: {
     title: "Marcos Gulhotti · Senior Software Engineer",
     description:
-      "Portfolio of Marcos Vinícius Gulhotti, Senior Software Engineer specializing in React, TypeScript, Next.js, and micro-frontend architectures for scalable web products.",
+      "Portfolio of Marcos Vinícius Gulhotti, Senior Software Engineer with 6 years in React, TypeScript, Next.js, Node.js, and React Native. Distributed systems, internal platforms, e-commerce, and healthcare.",
   },
   nav: {
     work: "Projects",
@@ -23,7 +23,7 @@ export const dict = {
   hero: {
     headline: "Products built to ship.",
     subhead:
-      "Software engineering with React, Next.js, TypeScript, and Node.js, from architecture to delivery.",
+      "Six years with React, Next.js, TypeScript, Node.js, and React Native, from architecture to delivery.",
     available: "Available for opportunities",
     contact: "Get in touch",
     downloadCv: "Download resume",
@@ -38,7 +38,7 @@ export const dict = {
     title: "Professional experience",
     projects: "Projects",
     syntheticNote:
-      "Over 5 years of experience building web and mobile applications across enterprise environments and digital products.",
+      "Six years building web and mobile applications across enterprise environments and digital products.",
   },
   work: {
     title: "Selected projects",
@@ -65,11 +65,11 @@ export const dict = {
   },
   about: {
     title: "About",
-    lead: "Senior Software Engineer with 5+ years building scalable web solutions and leading micro-frontend architectures for global e-commerce platforms. I specialize in React, TypeScript, and Next.js to deliver high-performance applications that drive business growth. Recent work includes a 30% performance improvement through micro-frontend optimization at Abercrombie & Fitch, 30+ micro-frontends in large-scale retail systems, and end-to-end digital products as a freelancer, from clinic management platforms to real estate websites. I work across the full stack with React, Next.js, TypeScript, Node.js, and MongoDB, spanning Fortune 500 companies and healthcare technology startups.",
+    lead: "Software Engineer with 6 years of experience building web and mobile applications with React, TypeScript, Next.js, Node.js, and React Native. I work in enterprise environments: distributed systems, internal management platforms, e-commerce, and healthcare. I focus on frontend architecture, components, API integration, and system design, owning features from implementation to delivery.",
     domainsLabel: "Domains",
     domains: [
       "E-commerce",
-      "Micro-frontends",
+      "Distributed systems",
       "Healthcare",
       "Enterprise",
       "EdTech",
@@ -79,31 +79,44 @@ export const dict = {
       "React",
       "TypeScript",
       "Next.js",
-      "Node.js",
-      "MongoDB",
-      "GraphQL",
       "React Native",
+      "Node.js",
+      "NestJS",
+      "GraphQL",
+      "MongoDB",
+      "SQL",
       "Jest",
       "Docker",
       "Vercel",
+      "GitHub Actions",
     ],
+    languagesLabel: "Languages",
+    languages: ["Portuguese · Native", "English · Professional"],
+    educationLabel: "Education",
+    education: ["Full Stack · Kenzie Academy Brazil · 2021"],
+    toolsLabel: "AI tools",
+    tools: ["GitHub Copilot", "Cursor", "Claude", "ChatGPT"],
     pathLabel: "Path",
     chapters: [
       {
         label: "Liore",
-        body: "As a freelancer, I architected and delivered complete digital products from conception to deployment: frontend, backend, integrations, and infrastructure. As sole developer, I built a complex clinic management platform with scheduling, clinical records, nutrition tracking, finance modules, and role-based workflows, alongside a high-performance real estate website with SEO optimization. Stack: React, Next.js, TypeScript, Node.js, MongoDB, Tailwind CSS, and Vercel.",
+        body: "As a freelance Senior Software Engineer, I built the internal management system for a medical platform from scratch. I modeled MongoDB with Mongoose, shipped REST APIs with JWT and role-based access control, server-side rules for scheduling and permissions, and real-time notifications with Pusher. The Next.js and TypeScript interface covers patients, doctors, appointments, payments, and administrative workflows. Deployed on Vercel.",
+      },
+      {
+        label: "Kyle Real Estate",
+        body: "As a freelance Senior Software Engineer, I built the website from scratch with Next.js, TypeScript, and Node.js. I owned the architecture, reusable components, validation, API integration, and business rules for property listings, with a responsive interface for people searching for properties.",
       },
       {
         label: "Abercrombie & Fitch",
-        body: "As Senior Software Engineer, I co-designed and developed a micro-frontend orchestration platform for a large-scale e-commerce site, contributing to a 30% performance improvement across global platforms with Next.js and TypeScript. Earlier as Software Engineer, I helped build a management software suite with 30+ microservices in a distributed architecture, modernized legacy projects, standardized development practices, and maintained API and UI documentation. Stack included React, TypeScript, Next.js, Vite, GraphQL, Jest, Storybook, Docker, and Podman.",
+        body: "As a Senior Software Engineer, I was the pod's frontend lead: I guided developers and led four internal SPAs. I contributed to creating and standardizing 30+ microservices, migrated legacy JavaScript applications to TypeScript and Vite, maintained internal libraries, and joined the core e-commerce transition from Java to Next.js. Day to day I used GitHub Copilot, Cursor, Claude, and ChatGPT. Stack: React, TypeScript, Node.js, GraphQL, Vite, Jest, and Next.js.",
       },
       {
         label: "ConectaDoc",
-        body: "At ConectaDoc, I managed technical development of a healthcare application used by an international client base, shipping feature enhancements that improved user experience. I contributed to technical decision-making and system design, strengthened data security and integrity with solid engineering practices and compliance standards, and worked across React, React Native, TypeScript, JavaScript, and Jest.",
+        body: "As a Junior Software Engineer, I migrated the company website to React and TypeScript, built white-label mobile apps in React Native for partner brands, and integrated the interfaces with backend APIs. I joined technical decisions with stakeholders and looked after code quality, refactoring, and stability.",
       },
       {
         label: "Kenzie Academy Brazil",
-        body: "As Peer Coach at Kenzie Academy Brazil, I provided technical mentorship and debugging support to fellow developers, improving learning outcomes and problem-solving skills. I evaluated and reviewed tasks in JavaScript, TypeScript, HTML, CSS, and React, and monitored student progress throughout the program.",
+        body: "As a Technical Mentor, I guided full-stack students in JavaScript, React, Node.js, and engineering practices. I created tasks and projects from scratch in React, TypeScript, JavaScript, Node.js, and Python, and reviewed code for quality, logic, and readability.",
       },
     ],
     closing:

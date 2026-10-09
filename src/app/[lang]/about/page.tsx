@@ -66,6 +66,15 @@ export default async function AboutPage({
       <div className="animate-rise animate-rise-delay-2 mt-10 grid gap-8 border-y border-hairline py-8 sm:grid-cols-2 sm:gap-10">
         <MetaList label={dict.about.domainsLabel} items={dict.about.domains} />
         <MetaList label={dict.about.stackLabel} items={dict.about.stack} />
+        <MetaList
+          label={dict.about.languagesLabel}
+          items={dict.about.languages}
+        />
+        <MetaList
+          label={dict.about.educationLabel}
+          items={dict.about.education}
+        />
+        <MetaList label={dict.about.toolsLabel} items={dict.about.tools} />
       </div>
 
       <section

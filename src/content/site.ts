@@ -94,18 +94,24 @@ export const stack: StackItem[] = [
   {
     id: "nextjs",
     name: "Next.js",
-    position: { top: "0%", left: "11%" },
+    position: { top: "0%", left: "15%" },
     motion: { duration: 6.1, delay: 0.35, y: 6, x: -2 },
   },
   {
     id: "typescript",
     name: "TypeScript",
-    position: { top: "36%", left: "20%" },
+    position: { top: "50%", left: "20%" },
     motion: { duration: 4.8, delay: 0.2, y: 4, x: 3 },
   },
-  {
+    {
     id: "expo",
     name: "Expo",
+    position: { top: "50%", left: "9%" },
+    motion: { duration: 5.2, delay: 0.1, y: 5, x: 2 },
+  },
+  {
+    id: "express",
+    name: "Express",
     position: { top: "6%", left: "29%" },
     motion: { duration: 5.4, delay: 0.5, y: 5, x: -2 },
   },
@@ -161,28 +167,47 @@ export const stack: StackItem[] = [
 
 export const experience: Experience[] = [
   {
-    id: "freelancer",
+    id: "liore",
     company: {
-      pt: "Freelancer",
-      en: "Freelancer",
+      pt: "Liore",
+      en: "Liore",
     },
     role: {
-      pt: "Engenheiro de Software",
-      en: "Software Engineer",
+      pt: "Engenheiro de Software Sênior · Freelance",
+      en: "Senior Software Engineer · Freelance",
     },
     period: {
-      pt: "Jan 2025 · Atual",
-      en: "Jan 2025 · Present",
+      pt: "Mar 2026 · Set 2026",
+      en: "Mar 2026 · Sep 2026",
     },
     summary: {
-      pt: "Arquitetura e entrega de produtos digitais ponta a ponta: frontend, backend, integrações e infraestrutura. Inclui plataforma de gestão clínica e site imobiliário com React, Next.js, TypeScript, Node.js, MongoDB e Vercel.",
-      en: "Architected and delivered digital products end to end: frontend, backend, integrations, and infrastructure. Includes a clinic management platform and a real estate website with React, Next.js, TypeScript, Node.js, MongoDB, and Vercel.",
+      pt: "Sistema interno de gestão para uma plataforma médica, do zero, com React, Next.js, TypeScript, Node.js e MongoDB. APIs de pacientes, agenda, pagamentos e administração, com JWT, RBAC, Mongoose e notificações em tempo real.",
+      en: "Internal management system for a medical platform, built from scratch with React, Next.js, TypeScript, Node.js, and MongoDB. APIs for patients, scheduling, payments, and administration, with JWT, RBAC, Mongoose, and real-time notifications.",
     },
-    current: true,
-    projectIds: ["liore-management-platform", "kyle-co-real-estate"],
+    projectIds: ["liore-management-platform"],
   },
   {
-    id: "abercrombie-fitch-senior",
+    id: "kyle-real-estate",
+    company: {
+      pt: "Kyle Real Estate",
+      en: "Kyle Real Estate",
+    },
+    role: {
+      pt: "Engenheiro de Software Sênior · Freelance",
+      en: "Senior Software Engineer · Freelance",
+    },
+    period: {
+      pt: "Mai 2026 · Jun 2026",
+      en: "May 2026 · Jun 2026",
+    },
+    summary: {
+      pt: "Site imobiliário do zero com Next.js, TypeScript e Node.js. Componentes reutilizáveis, validação, integração de APIs e regras de negócio para listagens, com ownership da arquitetura.",
+      en: "Real estate website built from scratch with Next.js, TypeScript, and Node.js. Reusable components, validation, API integration, and business rules for listings, with ownership of the architecture.",
+    },
+    projectIds: ["kyle-co-real-estate"],
+  },
+  {
+    id: "abercrombie-fitch",
     company: {
       pt: "Abercrombie & Fitch",
       en: "Abercrombie & Fitch",
@@ -192,34 +217,14 @@ export const experience: Experience[] = [
       en: "Senior Software Engineer",
     },
     period: {
-      pt: "Mar 2025 · Fev 2026",
-      en: "Mar 2025 · Feb 2026",
+      pt: "Nov 2022 · Mar 2026",
+      en: "Nov 2022 · Mar 2026",
     },
     summary: {
-      pt: "Co-projeto e desenvolvimento de plataforma de orquestração de micro-frontends para e-commerce de larga escala. Contribuição para 30% de melhoria de performance em plataformas globais com Next.js e TypeScript, alinhando decisões de arquitetura e developer experience.",
-      en: "Co-designed and developed a micro-frontend orchestration platform for large-scale e-commerce. Contributed to a 30% performance improvement across global platforms with Next.js and TypeScript, aligning architecture decisions and developer experience.",
+      pt: "Lead de frontend no pod, com quatro SPAs internas para gestão e e-commerce em React, TypeScript, Node.js e GraphQL. Padronização de 30+ microsserviços, migração de JavaScript para TypeScript e Vite, bibliotecas internas e participação na transição do e-commerce de Java para Next.js.",
+      en: "Lead frontend developer in a pod, guiding the team and leading four internal SPAs for management and e-commerce with React, TypeScript, Node.js, and GraphQL. Standardized 30+ microservices, migrated legacy JavaScript to TypeScript and Vite, maintained internal libraries, and joined the core e-commerce move from Java to Next.js.",
     },
-    projectIds: ["abercrombie-ecommerce"],
-  },
-  {
-    id: "abercrombie-fitch",
-    company: {
-      pt: "Abercrombie & Fitch",
-      en: "Abercrombie & Fitch",
-    },
-    role: {
-      pt: "Engenheiro de Software",
-      en: "Software Engineer",
-    },
-    period: {
-      pt: "Nov 2022 · Mar 2025",
-      en: "Nov 2022 · Mar 2025",
-    },
-    summary: {
-      pt: "Desenvolvimento de suíte de gestão com 30+ microsserviços em arquitetura distribuída. Modernização de projetos, padronização de práticas, documentação de APIs e UIs, e ownership de features com React, TypeScript, Vite, GraphQL e Jest.",
-      en: "Built a management software suite with 30+ microservices in a distributed architecture. Modernized projects, standardized practices, documented APIs and UIs, and owned features with React, TypeScript, Vite, GraphQL, and Jest.",
-    },
-    projectIds: ["enterprise-management-systems"],
+    projectIds: ["abercrombie-ecommerce", "enterprise-management-systems"],
   },
   {
     id: "conectadoc",
@@ -236,8 +241,8 @@ export const experience: Experience[] = [
       en: "May 2022 · Nov 2022",
     },
     summary: {
-      pt: "Desenvolvimento técnico de aplicação de saúde para clientes internacionais, com melhorias de UX, decisões de arquitetura e reforço de segurança e conformidade. Stack: React, React Native, TypeScript, JavaScript e Jest.",
-      en: "Led technical development of a healthcare application for international clients, shipping UX improvements, contributing to architecture decisions, and strengthening security and compliance. Stack: React, React Native, TypeScript, JavaScript, and Jest.",
+      pt: "Migração do site da empresa para React e TypeScript, aplicativos mobile white-label em React Native e integração das interfaces com as APIs, para uma plataforma de saúde usada por clientes internacionais.",
+      en: "Migrated the company website to React and TypeScript, built white-label mobile apps with React Native, and integrated the interfaces with backend APIs for a healthcare platform used by international clients.",
     },
     projectIds: ["healthcare-saas-platform"],
   },
@@ -249,15 +254,15 @@ export const experience: Experience[] = [
     },
     role: {
       pt: "Mentor Técnico",
-      en: "Peer Coach",
+      en: "Technical Mentor",
     },
     period: {
       pt: "Mar 2021 · Mai 2022",
       en: "Mar 2021 · May 2022",
     },
     summary: {
-      pt: "Mentoria técnica e suporte a resolução de problemas para desenvolvedores em formação. Avaliação e revisão de tarefas em JavaScript, TypeScript, HTML, CSS e React, com acompanhamento do progresso dos alunos.",
-      en: "Provided technical mentorship and debugging support to developing engineers. Evaluated and reviewed tasks in JavaScript, TypeScript, HTML, CSS, and React, while monitoring student progress.",
+      pt: "Mentoria técnica para alunos de desenvolvimento full stack. Criação de tarefas e projetos do zero e revisão de código em JavaScript, React, TypeScript, Node.js e Python.",
+      en: "Technical mentorship for full-stack web development students. Created tasks and projects from scratch and reviewed code in JavaScript, React, TypeScript, Node.js, and Python.",
     },
   },
 ];
@@ -271,15 +276,15 @@ export const projects: Project[] = [
       en: "Clinic Management Platform",
     },
     description: {
-      pt: "Plataforma completa de gestão clínica construída do zero: agenda, prontuários, nutrição, financeiro e fluxos por papel, com arquitetura full-stack em Next.js, TypeScript e Node.js.",
-      en: "Complete clinic management platform built from scratch: scheduling, clinical records, nutrition, finance, and role-based workflows, with full-stack architecture in Next.js, TypeScript, and Node.js.",
+      pt: "Sistema interno de gestão médica construído do zero: pacientes, agenda, pagamentos e fluxos administrativos, com Next.js, TypeScript, Node.js, MongoDB, JWT e notificações em tempo real.",
+      en: "Internal medical management system built from scratch: patients, scheduling, payments, and administrative workflows, with Next.js, TypeScript, Node.js, MongoDB, JWT, and real-time notifications.",
     },
     client: {
       pt: "Liore",
       en: "Liore",
     },
-    startDate: { pt: "Nov 2025", en: "Nov 2025" },
-    endDate: { pt: "Jun 2026", en: "Jun 2026" },
+    startDate: { pt: "Mar 2026", en: "Mar 2026" },
+    endDate: { pt: "Set 2026", en: "Sep 2026" },
     logo: "/photos/liore-emblem.avif",
     logoOnWhite: true,
     logoScale: 2,
@@ -289,9 +294,12 @@ export const projects: Project[] = [
       "TypeScript",
       "Node.js",
       "MongoDB",
+      "Mongoose",
+      "REST",
+      "JWT",
+      "Pusher",
       "React Hook Form",
       "Zod",
-      "FullCalendar",
     ],
     gallery: [
       {
@@ -452,12 +460,12 @@ export const projects: Project[] = [
     caseStudy: {
       overview: [
         {
-          pt: "Arquitetura e entrega de um produto digital completo para a Liore, da concepção ao deploy, cobrindo frontend, backend, integrações e infraestrutura.",
-          en: "Architected and delivered a complete digital product for Liore, from conception to deployment, covering frontend, backend, integrations, and infrastructure.",
+          pt: "Construí do zero o sistema interno de gestão da plataforma médica da Liore, da arquitetura ao deploy na Vercel.",
+          en: "Built Liore's internal management system for a medical platform from scratch, from architecture through deployment on Vercel.",
         },
         {
-          pt: "Como único desenvolvedor, implementei a plataforma de gestão clínica com Next.js, TypeScript, Node.js e MongoDB, com foco em escalabilidade e manutenção.",
-          en: "As the sole developer, I built the clinic management platform with Next.js, TypeScript, Node.js, and MongoDB, focused on scalability and maintainability.",
+          pt: "Como único desenvolvedor, implementei backend, modelagem em MongoDB, APIs e a interface em Next.js, TypeScript e Node.js.",
+          en: "As the sole developer, I implemented the backend, MongoDB data model, APIs, and the interface with Next.js, TypeScript, and Node.js.",
         },
       ],
       role: {
@@ -466,30 +474,30 @@ export const projects: Project[] = [
       },
       highlights: [
         {
-          pt: "Módulos de agenda, prontuários clínicos, acompanhamento nutricional, financeiro e fluxos com controle de papéis.",
-          en: "Modules for scheduling, clinical records, nutrition tracking, finance, and role-based workflows.",
+          pt: "APIs para gestão de pacientes, agenda de médicos, consultas, pagamentos e fluxos administrativos.",
+          en: "APIs for patient management, doctor scheduling, appointments, payment tracking, and administrative workflows.",
         },
         {
-          pt: "Componentes frontend reutilizáveis e fluxos de aplicação estruturados para manter o sistema escalável e sustentável.",
-          en: "Reusable frontend components and structured application flows to keep the system scalable and maintainable.",
+          pt: "Regras de servidor para disponibilidade da agenda, validação de consultas, permissões e gestão de dados.",
+          en: "Server-side logic for scheduling availability, appointment validation, user permissions, and data management.",
         },
         {
-          pt: "Validação robusta de formulários, tratamento de dados, integração com APIs e regras de negócio para disponibilidade e gestão de agendamentos.",
-          en: "Robust form validation, data handling, API integration, and business rules for scheduling availability and appointment management.",
+          pt: "Schemas MongoDB com Mongoose e APIs REST com autenticação JWT e controle de acesso por papel (RBAC).",
+          en: "MongoDB schemas with Mongoose and REST APIs with JWT authentication and role-based access control (RBAC).",
         },
         {
-          pt: "Interface limpa e responsiva, pensada para usabilidade de profissionais de saúde e usuários administrativos.",
-          en: "Clean, responsive interface focused on usability for healthcare professionals and administrative users.",
+          pt: "Notificações em tempo real com Pusher e componentes reutilizáveis em Next.js e TypeScript.",
+          en: "Real-time notifications with Pusher and reusable frontend components in Next.js and TypeScript.",
         },
       ],
       notes: [
         {
-          pt: "Stack principal: Next.js, TypeScript, Node.js, MongoDB, React Hook Form, Zod e FullCalendar.",
-          en: "Core stack: Next.js, TypeScript, Node.js, MongoDB, React Hook Form, Zod, and FullCalendar.",
+          pt: "Stack principal: React, Next.js, TypeScript, Node.js, MongoDB, Mongoose, JWT e Pusher. Deploy na Vercel.",
+          en: "Core stack: React, Next.js, TypeScript, Node.js, MongoDB, Mongoose, JWT, and Pusher. Deployed on Vercel.",
         },
         {
-          pt: "O escopo cobre operação clínica do dia a dia: pacientes, agenda, consultas, financeiro e administração em um só produto.",
-          en: "Scope covers day-to-day clinic operations: patients, scheduling, appointments, finance, and administration in one product.",
+          pt: "Ownership da arquitetura ponta a ponta: backend, modelagem, APIs, frontend e deploy.",
+          en: "End-to-end architecture ownership: backend, data modeling, APIs, frontend, and deployment.",
         },
       ],
     },
@@ -502,70 +510,62 @@ export const projects: Project[] = [
       en: "Real Estate Website",
     },
     description: {
-      pt: "Website de marketing imobiliário com design system próprio, formulário de contato, mapa, SEO e entrega ponta a ponta.",
-      en: "Real estate marketing site with a custom design system, contact form, map, SEO, and end-to-end delivery.",
+      pt: "Site imobiliário construído do zero com Next.js, TypeScript e Node.js, com componentes reutilizáveis, validação, integração de APIs e regras de negócio para listagens.",
+      en: "Real estate website built from scratch with Next.js, TypeScript, and Node.js, with reusable components, validation, API integration, and business rules for property listings.",
     },
     client: {
-      pt: "Kyle & Co.",
-      en: "Kyle & Co.",
+      pt: "Kyle Real Estate",
+      en: "Kyle Real Estate",
     },
     startDate: { pt: "Mai 2026", en: "May 2026" },
-    endDate: { pt: "Jul 2026", en: "Jul 2026" },
+    endDate: { pt: "Jun 2026", en: "Jun 2026" },
     logo: "/photos/kyle-emblem.avif",
     logoOnWhite: true,
     logoScale: 2,
     freelance: true,
     url: "https://www.kylenrealestate.com/",
-    tags: [
-      "Next.js",
-      "TypeScript",
-      "Tailwind CSS",
-      "shadcn/ui",
-      "Zod",
-      "MapLibre",
-      "SEO",
-    ],
+    tags: ["Next.js", "TypeScript", "Node.js", "Tailwind CSS", "Zod"],
     caseStudy: {
       overview: [
         {
-          pt: "A Kyle & Co. precisava de um site profissional para compradores, locatários e investidores, com clareza de marca e um caminho óbvio para contato.",
-          en: "Kyle & Co. needed a professional site for buyers, renters, and investors, with clear branding and an obvious path to get in touch.",
+          pt: "Construí o site da Kyle Real Estate do zero com Next.js, TypeScript e Node.js, com uma arquitetura full stack pensada para escalar.",
+          en: "Built the Kyle Real Estate website from scratch with Next.js, TypeScript, and Node.js, on a full-stack architecture meant to scale.",
         },
         {
-          pt: "Entreguei o projeto sozinho, da arquitetura ao deploy, incluindo páginas institucionais, formulário validado com envio de e-mail, mapa interativo e base de SEO.",
-          en: "I delivered the project alone, from architecture to deploy, including institutional pages, a validated contact form with email delivery, an interactive map, and SEO foundations.",
+          pt: "O foco foi uma interface responsiva para quem busca imóveis, com validação, tratamento de dados, integração de APIs e regras de negócio das listagens.",
+          en: "The focus was a responsive interface for people searching for properties, with validation, data handling, API integration, and business rules for listings.",
         },
       ],
       role: {
-        pt: "Único desenvolvedor, ownership ponta a ponta.",
-        en: "Sole developer with end-to-end ownership.",
+        pt: "Único desenvolvedor, ownership da arquitetura e da entrega.",
+        en: "Sole developer with ownership of architecture and delivery.",
       },
       highlights: [
         {
-          pt: "Home, About, Contact, Privacy e Terms com hierarquia visual e componentes reutilizáveis.",
-          en: "Home, About, Contact, Privacy, and Terms with clear visual hierarchy and reusable components.",
+          pt: "Componentes reutilizáveis e fluxos estruturados para manter o sistema escalável.",
+          en: "Reusable frontend components and structured application flows to keep the system scalable.",
         },
         {
-          pt: "Formulário de contato com validação Zod e envio de e-mail confiável.",
-          en: "Contact form with Zod validation and reliable email delivery.",
+          pt: "Validação de formulários, tratamento de dados, integração de APIs e regras de negócio das listagens.",
+          en: "Form validation, data handling, API integration, and business rules for property listings.",
         },
         {
-          pt: "Mapa interativo com MapLibre e painéis de informação do escritório.",
-          en: "Interactive MapLibre map and office information panels.",
+          pt: "Interface limpa e responsiva, pensada para quem busca imóveis.",
+          en: "Clean, responsive interface focused on people searching for properties.",
         },
         {
-          pt: "SEO, sitemap, Open Graph, acessibilidade e atenção a performance no App Router.",
-          en: "SEO, sitemap, Open Graph, accessibility, and performance attention on the App Router.",
+          pt: "Decisões de arquitetura das APIs em Node.js e do frontend em Next.js e TypeScript.",
+          en: "Architecture decisions covering Node.js API design and the Next.js and TypeScript frontend.",
         },
       ],
       notes: [
         {
-          pt: "Stack: Next.js 16, React 19, TypeScript, Tailwind CSS v4, shadcn/ui e deploy na Vercel.",
-          en: "Stack: Next.js 16, React 19, TypeScript, Tailwind CSS v4, shadcn/ui, and Vercel deployment.",
+          pt: "Stack: Next.js, TypeScript, Node.js, Tailwind CSS e Zod. Deploy na Vercel.",
+          en: "Stack: Next.js, TypeScript, Node.js, Tailwind CSS, and Zod. Deployed on Vercel.",
         },
         {
-          pt: "Design system próprio com tipografia expressiva, header com contraste dinâmico e seções reutilizáveis.",
-          en: "Custom design system with expressive typography, dynamic header contrast, and reusable section patterns.",
+          pt: "Entrega inclui páginas institucionais, formulário de contato, mapa e base de SEO.",
+          en: "Delivery includes institutional pages, a contact form, a map, and SEO foundations.",
         },
       ],
     },
@@ -578,70 +578,62 @@ export const projects: Project[] = [
       en: "E-commerce Platform",
     },
     description: {
-      pt: "Orquestração de micro-frontends e evolução da plataforma de e-commerce global, com foco em performance e integração de múltiplas aplicações frontend.",
-      en: "Micro-frontend orchestration and evolution of the global e-commerce platform, focused on performance and seamless integration of multiple frontend applications.",
+      pt: "Participação na migração do e-commerce principal de Java para Next.js, levando páginas para o novo projeto para modernizar a aplicação.",
+      en: "Contributed to migrating the core e-commerce project from Java to Next.js, moving pages into the new project to modernize the application.",
     },
     client: {
       pt: "Abercrombie & Fitch",
       en: "Abercrombie & Fitch",
     },
     startDate: {
-      pt: "Mar 2025",
-      en: "Mar 2025",
+      pt: "Nov 2022",
+      en: "Nov 2022",
     },
     endDate: {
-      pt: "Fev 2026",
-      en: "Feb 2026",
+      pt: "Mar 2026",
+      en: "Mar 2026",
     },
     logo: "/photos/abercrombie-fitch-emblem.avif",
     logoOnWhite: true,
     url: "https://www.abercrombie.com/shop/wd",
-    tags: [
-      "React",
-      "Next.js",
-      "TypeScript",
-      "Micro-frontends",
-      "Jest",
-      "Docker",
-      "E-commerce",
-    ],
+    tags: ["React", "Next.js", "TypeScript", "Node.js", "GraphQL", "Jest"],
     caseStudy: {
       overview: [
         {
-          pt: "Co-projetei e desenvolvi a plataforma de orquestração de micro-frontends do e-commerce da Abercrombie & Fitch, permitindo integração fluida de múltiplas aplicações frontend.",
-          en: "Co-designed and developed the micro-frontend orchestration platform for Abercrombie & Fitch e-commerce, enabling seamless integration of multiple frontend applications.",
+          pt: "Participei da transição do e-commerce principal de Java para Next.js, migrando páginas para o novo projeto para modernizar a aplicação.",
+          en: "Joined the transition of the core e-commerce project from Java to Next.js, migrating pages into the new project to modernize the application.",
         },
         {
-          pt: "O trabalho contribuiu para cerca de 30% de melhoria de performance nas plataformas globais, com Next.js, TypeScript e colaboração cross-funcional em decisões de arquitetura e developer experience.",
-          en: "The work contributed to roughly a 30% performance improvement across global platforms, using Next.js and TypeScript while collaborating cross-functionally on architecture decisions and developer experience.",
+          pt: "O trabalho usou React, TypeScript, Node.js e GraphQL, com documentação de APIs e interfaces para manter consistência entre os times.",
+          en: "The work used React, TypeScript, Node.js, and GraphQL, with API and UI documentation to keep teams consistent.",
         },
       ],
       role: {
-        pt: "Engenheiro de Software Sênior em plataforma e-commerce e micro-frontends.",
-        en: "Senior Software Engineer on e-commerce platform and micro-frontends.",
+        pt: "Engenheiro de Software Sênior na migração do e-commerce para Next.js.",
+        en: "Senior Software Engineer on the e-commerce migration to Next.js.",
       },
       highlights: [
         {
-          pt: "Orquestração de micro-frontends para integrar múltiplas aplicações no site de e-commerce.",
-          en: "Micro-frontend orchestration to integrate multiple applications into the e-commerce site.",
+          pt: "Migração de páginas do e-commerce de Java para um projeto Next.js.",
+          en: "Migration of e-commerce pages from Java into a Next.js project.",
         },
         {
-          pt: "Melhoria de performance em plataformas globais via arquitetura e manutenção de micro-frontends.",
-          en: "Global platform performance gains through micro-frontend architecture development and maintenance.",
+          pt: "Desenvolvimento com React, TypeScript, Node.js e GraphQL.",
+          en: "Development with React, TypeScript, Node.js, and GraphQL.",
         },
         {
-          pt: "Alinhamento de decisões de arquitetura e melhoria da experiência de desenvolvimento para entrega contínua.",
-          en: "Architecture alignment and developer experience improvements supporting continuous feature delivery.",
+          pt: "Documentação de APIs e interfaces para consistência e compartilhamento de conhecimento.",
+          en: "API and UI documentation for consistency and knowledge sharing.",
         },
       ],
       notes: [
         {
-          pt: "Stack: React, TypeScript, Next.js, JavaScript, Jest, Docker e Podman.",
-          en: "Stack: React, TypeScript, Next.js, JavaScript, Jest, Docker, and Podman.",
+          pt: "Stack: React, TypeScript, Next.js, Node.js, GraphQL e Jest.",
+          en: "Stack: React, TypeScript, Next.js, Node.js, GraphQL, and Jest.",
         },
         {
-          pt: "Ambiente remoto com times cross-funcionais em escala Fortune 500.",
-          en: "Remote environment with cross-functional teams at Fortune 500 scale.",
+          pt: "Atuação remota para os Estados Unidos, de novembro de 2022 a março de 2026.",
+          en: "Remote work for the United States, from November 2022 to March 2026.",
         },
       ],
     },
@@ -654,63 +646,59 @@ export const projects: Project[] = [
       en: "Distributed Enterprise Systems",
     },
     description: {
-      pt: "Suíte de gestão com 30+ microsserviços em arquitetura distribuída, modernização de projetos e padronização de desenvolvimento.",
-      en: "Management software suite with 30+ microservices in a distributed architecture, project modernization, and development standardization.",
+      pt: "Sistemas internos de gestão em arquitetura distribuída: lead de frontend no pod, quatro SPAs, 30+ microsserviços e migração de JavaScript para TypeScript e Vite.",
+      en: "Internal management systems in a distributed architecture: pod frontend lead, four SPAs, 30+ microservices, and a migration from JavaScript to TypeScript and Vite.",
     },
     client: {
       pt: "Abercrombie & Fitch",
       en: "Abercrombie & Fitch",
     },
     startDate: { pt: "Nov 2022", en: "Nov 2022" },
-    endDate: { pt: "Mar 2025", en: "Mar 2025" },
+    endDate: { pt: "Mar 2026", en: "Mar 2026" },
     logo: "/photos/abercrombie-fitch-emblem.avif",
     logoOnWhite: true,
-    tags: [
-      "React",
-      "Vite",
-      "TypeScript",
-      "GraphQL",
-      "Microservices",
-      "Jest",
-      "Storybook",
-    ],
+    tags: ["React", "TypeScript", "Vite", "Node.js", "GraphQL", "Jest"],
     caseStudy: {
       overview: [
         {
-          pt: "Colaborei com times cross-funcionais no desenvolvimento de uma suíte de gestão, contribuindo para a criação de 30+ microsserviços em arquitetura distribuída.",
-          en: "Collaborated with cross-functional teams to develop a management software suite, contributing to the creation of 30+ microservices within a distributed system architecture.",
+          pt: "Fui lead de frontend no pod, orientando desenvolvedores e liderando quatro SPAs para operações internas.",
+          en: "Served as the pod's lead frontend developer, guiding developers and leading four SPAs for internal operations.",
         },
         {
-          pt: "Modernizei projetos existentes, padronizei práticas de desenvolvimento e mantive documentação de APIs e interfaces para conformidade e transferência de conhecimento.",
-          en: "Modernized existing projects, standardized development practices, and maintained API and UI documentation for compliance and knowledge transfer.",
+          pt: "Contribuí para a criação e padronização de mais de 30 microsserviços e migrei aplicações JavaScript legadas para TypeScript e Vite, mantendo bibliotecas internas.",
+          en: "Contributed to creating and standardizing 30+ microservices and migrated legacy JavaScript applications to TypeScript and Vite, while maintaining internal libraries.",
         },
       ],
       role: {
-        pt: "Engenheiro de Software em sistemas internos e plataforma.",
-        en: "Software Engineer on internal systems and platform work.",
+        pt: "Engenheiro de Software Sênior e lead de frontend no pod.",
+        en: "Senior Software Engineer and frontend lead in the pod.",
       },
       highlights: [
         {
-          pt: "Contribuição para 30+ microsserviços em uma malha distribuída de larga escala.",
-          en: "Contribution to 30+ microservices in a large-scale distributed mesh.",
+          pt: "Liderança de quatro SPAs internas e orientação de outros desenvolvedores do pod.",
+          en: "Led four internal SPAs and guided other developers in the pod.",
         },
         {
-          pt: "Modernização tecnológica e padronização de desenvolvimento no novo grupo de software.",
-          en: "Technology modernization and development standardization across the new software group.",
+          pt: "Criação e padronização de mais de 30 microsserviços em arquitetura distribuída.",
+          en: "Creation and standardization of 30+ microservices in a distributed architecture.",
         },
         {
-          pt: "Ownership de múltiplos projetos: novas features, resolução de problemas e documentação técnica.",
-          en: "Ownership of multiple projects: new features, issue resolution, and technical documentation.",
+          pt: "Migração de JavaScript legado para TypeScript e Vite, com manutenção de bibliotecas internas.",
+          en: "Migration of legacy JavaScript to TypeScript and Vite, plus maintenance of internal libraries.",
+        },
+        {
+          pt: "Documentação de APIs e interfaces, e uso diário de GitHub Copilot, Cursor, Claude e ChatGPT.",
+          en: "API and UI documentation, with GitHub Copilot, Cursor, Claude, and ChatGPT in the daily workflow.",
         },
       ],
       notes: [
         {
-          pt: "Stack: React, TypeScript, Vite, GraphQL, JavaScript, Jest, Storybook e Apollo Server.",
-          en: "Stack: React, TypeScript, Vite, GraphQL, JavaScript, Jest, Storybook, and Apollo Server.",
+          pt: "Stack: React, TypeScript, Node.js, GraphQL, Vite e Jest.",
+          en: "Stack: React, TypeScript, Node.js, GraphQL, Vite, and Jest.",
         },
         {
-          pt: "Ênfase em consistência técnica, reuso e manutenibilidade em escala corporativa.",
-          en: "Emphasis on technical consistency, reuse, and maintainability at enterprise scale.",
+          pt: "Atuação remota para os Estados Unidos, de novembro de 2022 a março de 2026.",
+          en: "Remote work for the United States, from November 2022 to March 2026.",
         },
       ],
     },
@@ -723,8 +711,8 @@ export const projects: Project[] = [
       en: "Healthcare SaaS Platform",
     },
     description: {
-      pt: "Aplicação de saúde web e mobile para clientes internacionais, com foco em UX, decisões técnicas e segurança de dados.",
-      en: "Web and mobile healthcare application for international clients, focused on UX, technical decisions, and data security.",
+      pt: "Migração do site para React e TypeScript, aplicativos mobile white-label em React Native e integração com APIs, para clientes internacionais.",
+      en: "Website migration to React and TypeScript, white-label React Native apps, and API integration for international clients.",
     },
     client: {
       pt: "ConectaDoc",
@@ -735,44 +723,48 @@ export const projects: Project[] = [
     logo: "/photos/conectadoc-emblem.avif",
     logoOnWhite: true,
     url: "https://conectadoc.com.br/",
-    tags: ["React", "React Native", "TypeScript", "JavaScript", "Jest"],
+    tags: ["React", "React Native", "TypeScript", "JavaScript"],
     caseStudy: {
       overview: [
         {
-          pt: "Gerenciei o desenvolvimento técnico de uma aplicação de saúde usada por clientes internacionais, entregando melhorias que elevaram a experiência do usuário.",
-          en: "Managed technical development of a healthcare application used by an international client base, shipping feature enhancements that improved user experience.",
+          pt: "Migrei o site da empresa para React e TypeScript, melhorando performance e manutenção de uma plataforma de saúde usada por clientes internacionais.",
+          en: "Migrated the company website to React and TypeScript, improving performance and maintainability for a healthcare platform used by international clients.",
         },
         {
-          pt: "Participei de decisões técnicas e de design de sistema, reforçando segurança e integridade de dados com boas práticas e conformidade.",
-          en: "Contributed to technical decision-making and system design, strengthening data security and integrity with solid engineering practices and compliance standards.",
+          pt: "Desenvolvi aplicativos mobile white-label em React Native para marcas parceiras e integrei as interfaces às APIs do backend.",
+          en: "Built white-label mobile apps in React Native for partner brands and integrated the interfaces with backend APIs.",
         },
       ],
       role: {
-        pt: "Engenheiro de Software Júnior, responsável técnico da aplicação.",
-        en: "Junior Software Engineer owning technical aspects of the application.",
+        pt: "Engenheiro de Software Júnior na plataforma web e nos apps white-label.",
+        en: "Junior Software Engineer on the website and white-label apps.",
       },
       highlights: [
         {
-          pt: "Melhorias de features e UX para base internacional de clientes.",
-          en: "Feature and UX enhancements for an international client base.",
+          pt: "Migração completa do site para React e TypeScript.",
+          en: "Full website migration to React and TypeScript.",
         },
         {
-          pt: "Participação em decisões de tecnologia e design de sistema.",
-          en: "Contribution to technology decisions and system design approaches.",
+          pt: "Aplicativos mobile white-label em React Native para marcas parceiras.",
+          en: "White-label mobile applications in React Native for partner brands.",
         },
         {
-          pt: "Práticas de segurança e conformidade em sistemas de saúde.",
-          en: "Security and compliance practices in healthcare systems.",
+          pt: "Integração das interfaces com as APIs e participação em decisões técnicas com stakeholders.",
+          en: "Interface integration with APIs and participation in technical decisions with stakeholders.",
+        },
+        {
+          pt: "Qualidade, refactor e estabilidade, com ownership de features.",
+          en: "Code quality, refactoring, and stability, with feature ownership.",
         },
       ],
       notes: [
         {
-          pt: "Stack: React, React Native, TypeScript, JavaScript e Jest.",
-          en: "Stack: React, React Native, TypeScript, JavaScript, and Jest.",
+          pt: "Stack: React, React Native, TypeScript e JavaScript.",
+          en: "Stack: React, React Native, TypeScript, and JavaScript.",
         },
         {
-          pt: "Experiência próxima do produto em um SaaS de saúde em operação.",
-          en: "Close-to-product experience in a live healthcare SaaS environment.",
+          pt: "Plataforma de saúde em operação, com clientes internacionais.",
+          en: "Live healthcare platform with international clients.",
         },
       ],
     },
