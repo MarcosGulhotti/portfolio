@@ -72,7 +72,7 @@ export const site = {
     en: "Moreira Sales, Paraná, Brazil",
   },
   available: true,
-  portrait: "/photos/marcos.avif",
+  portrait: "/photos/profile-pic.PNG",
   github: "https://github.com/MarcosGulhotti",
   email: "marcosgulhotti.dev@gmail.com",
   linkedin: "https://www.linkedin.com/in/marcosviniciusgulhotti/",
