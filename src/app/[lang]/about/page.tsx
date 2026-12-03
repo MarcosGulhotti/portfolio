@@ -107,10 +107,6 @@ export default async function AboutPage({
         </ol>
       </section>
 
-      <p className="mt-12 max-w-prose border-t border-hairline pt-10 text-base leading-relaxed text-ink sm:text-lg">
-        {dict.about.closing}
-      </p>
-
       <div className="mt-12 flex flex-wrap items-center gap-3">
         <Link
           href={withLocale("/contact", locale)}

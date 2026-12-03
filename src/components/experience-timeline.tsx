@@ -62,14 +62,9 @@ export function ExperienceTimeline({
                       <li key={project.id}>
                         <Link
                           href={withLocale(`/work/${project.slug}`, locale)}
-                          className="group inline-flex items-baseline gap-2 text-sm text-ink transition-colors hover:text-accent"
+                          className="group inline-flex items-baseline gap-2 text-sm font-medium text-ink transition-colors hover:text-accent"
                         >
-                          <span className="font-medium">
-                            {project.client[locale]}
-                          </span>
-                          <span className="text-muted group-hover:text-accent/80">
-                            {project.name[locale]}
-                          </span>
+                          <span>{project.name[locale]}</span>
                           <span
                             aria-hidden
                             className="text-muted transition-colors group-hover:text-accent"

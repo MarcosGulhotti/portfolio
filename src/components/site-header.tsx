@@ -107,18 +107,18 @@ export function Hero({
         {dict.hero.subhead}
       </p>
 
-      <p className="animate-rise animate-rise-delay-2 mt-5 font-mono text-xs uppercase tracking-[0.08em] text-muted">
-        <span className="text-ink">{site.shortName}</span>
-        <span className="mx-2 opacity-40" aria-hidden>
+      <p className="animate-rise animate-rise-delay-2 mt-5 flex flex-wrap items-center justify-center gap-x-2 gap-y-1 font-mono text-xs uppercase tracking-[0.08em] text-muted">
+        <span className="whitespace-nowrap text-ink">{site.shortName}</span>
+        <span className="opacity-40" aria-hidden>
           ·
         </span>
-        <span>{site.location[locale]}</span>
+        <span className="whitespace-nowrap">{site.location[locale]}</span>
         {site.available ? (
           <>
-            <span className="mx-2 opacity-40" aria-hidden>
+            <span className="opacity-40" aria-hidden>
               ·
             </span>
-            <span className="inline-flex items-center gap-1.5 text-ink">
+            <span className="inline-flex items-center gap-1.5 whitespace-nowrap text-ink">
               <span
                 className="inline-block size-1.5 rounded-full bg-accent"
                 aria-hidden
