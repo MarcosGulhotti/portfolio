@@ -100,12 +100,16 @@ export const dict = {
     pathLabel: "Path",
     chapters: [
       {
+        label: "Describe",
+        body: "Senior Full Stack Engineer, remote for the United States, since November 2026. I work on Describe, an operations platform for emergency medicine groups, urgent cares, and hospitals that brings AI scheduling, payroll calculation, provider performance tracking, and credentialing into one system.",
+      },
+      {
         label: "Liore",
-        body: "Freelance Senior Software Engineer, March to September 2026. I built an internal management system for a medical platform from scratch with React, Next.js, TypeScript, Node.js, and MongoDB. I designed APIs for patients, doctor scheduling, appointments, payments, and administration, with server-side rules for availability, appointment validation, and permissions. I modeled the data with Mongoose, shipped REST APIs with JWT and role-based access control, added real-time notifications with Pusher, and owned the architecture through deployment on Vercel.",
+        body: "Freelance Senior Software Engineer, since July 2025. I built, alone, the management system the Clínica Liore team uses every day: a schedule with day, week, month, and list views, clinical records with anamnesis, anthropometry, prescriptions, and meal plans on the TACO food table, finance with CSV export, and inventory with stock lots. I designed five access roles scoped per doctor, sessions and access logs built for health data (LGPD), real-time notifications with Pusher, and over 370 test files, deployed on Vercel.",
       },
       {
         label: "Kyle Real Estate",
-        body: "Freelance Senior Software Engineer, May to June 2026. I built a real estate website from scratch with Next.js, TypeScript, and Node.js. I designed reusable components and application flows, implemented form validation, data handling, API integration, and business rules for property listings, and owned the Node.js API design together with the Next.js frontend.",
+        body: "Freelance Senior Software Engineer, May to September 2026. I built, alone, a US realtor's website with Next.js and TypeScript: a portfolio of the 9 deals he closed, each with its own static page, a Server Action contact form validated with Zod, an office map with MapLibre, and per-page SEO with a sitemap.",
       },
       {
         label: "Abercrombie & Fitch",
@@ -120,13 +124,11 @@ export const dict = {
         body: "Technical Mentor, remote in Brazil, March 2021 to May 2022. I led mentorship for full-stack students in JavaScript, React, Node.js, and engineering practices. I created tasks and projects from scratch in React, TypeScript, JavaScript, Node.js, and Python, and reviewed student work for code quality, logic, and readability.",
       },
     ],
-    closing:
-      "Currently seeking Senior Software Engineer opportunities where I can apply my expertise in modern web technologies and system architecture to build impactful products.",
   },
   contact: {
     title: "Contact",
     intro:
-      "I'm seeking Senior Software Engineer opportunities: remote roles, product work, and conversations about building digital systems that scale.",
+      "To talk about product, projects, or working together: email, LinkedIn, or WhatsApp.",
     email: "Email",
     linkedin: "LinkedIn",
     whatsapp: "WhatsApp",

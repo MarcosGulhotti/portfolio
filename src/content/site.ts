@@ -71,7 +71,7 @@ export const site = {
     pt: "Moreira Sales, Paraná, Brasil",
     en: "Moreira Sales, Paraná, Brazil",
   },
-  available: true,
+  available: false,
   portrait: "/photos/profile-pic.PNG",
   github: "https://github.com/MarcosGulhotti",
   email: "marcosgulhotti.dev@gmail.com",
@@ -167,6 +167,26 @@ export const stack: StackItem[] = [
 
 export const experience: Experience[] = [
   {
+    id: "describe",
+    company: {
+      pt: "Describe",
+      en: "Describe",
+    },
+    role: {
+      pt: "Engenheiro Full Stack Sênior",
+      en: "Senior Full Stack Engineer",
+    },
+    period: {
+      pt: "Nov 2026 · Atual",
+      en: "Nov 2026 · Present",
+    },
+    summary: {
+      pt: "Plataforma de operações para grupos médicos e hospitais nos Estados Unidos: escala com IA, cálculo de folha, métricas de desempenho e credenciamento de profissionais, com TypeScript, React, Deno e AWS.",
+      en: "Operations platform for US physician groups and hospitals: AI scheduling, payroll calculation, performance metrics, and provider credentialing, with TypeScript, React, Deno, and AWS.",
+    },
+    current: true,
+  },
+  {
     id: "liore",
     company: {
       pt: "Liore",
@@ -177,13 +197,14 @@ export const experience: Experience[] = [
       en: "Senior Software Engineer · Freelance",
     },
     period: {
-      pt: "Mar 2026 · Set 2026",
-      en: "Mar 2026 · Sep 2026",
+      pt: "Jul 2025 · Atual",
+      en: "Jul 2025 · Present",
     },
     summary: {
-      pt: "Sistema interno de gestão para uma plataforma médica, do zero, com React, Next.js, TypeScript, Node.js e MongoDB. APIs de pacientes, agenda, pagamentos e administração, com JWT, RBAC, Mongoose e notificações em tempo real.",
-      en: "Internal management system for a medical platform, built from scratch with React, Next.js, TypeScript, Node.js, and MongoDB. APIs for patients, scheduling, payments, and administration, with JWT, RBAC, Mongoose, and real-time notifications.",
+      pt: "Sistema de gestão que a equipe da Clínica Liore usa todos os dias, construído sozinho do zero: agenda, prontuário, nutrição, financeiro e estoque, com 5 papéis de acesso e escopo por médico. Next.js, TypeScript, MongoDB e Pusher.",
+      en: "The management system the Clínica Liore team uses every day, built alone from scratch: scheduling, records, nutrition, finance, and inventory, with 5 access roles scoped per doctor. Next.js, TypeScript, MongoDB, and Pusher.",
     },
+    current: true,
     projectIds: ["liore-management-platform"],
   },
   {
@@ -197,12 +218,12 @@ export const experience: Experience[] = [
       en: "Senior Software Engineer · Freelance",
     },
     period: {
-      pt: "Mai 2026 · Jun 2026",
-      en: "May 2026 · Jun 2026",
+      pt: "Mai 2026 · Set 2026",
+      en: "May 2026 · Sep 2026",
     },
     summary: {
-      pt: "Site imobiliário do zero com Next.js, TypeScript e Node.js. Componentes reutilizáveis, validação, integração de APIs e regras de negócio para listagens, com ownership da arquitetura.",
-      en: "Real estate website built from scratch with Next.js, TypeScript, and Node.js. Reusable components, validation, API integration, and business rules for listings, with ownership of the architecture.",
+      pt: "Site de um corretor nos Estados Unidos, do zero em Next.js e TypeScript: portfólio de 9 negócios fechados em páginas estáticas, contato por Server Action com Zod, mapa e SEO por página.",
+      en: "A US realtor's website, built from scratch in Next.js and TypeScript: 9 closed deals as static pages, a Server Action contact form with Zod, a map, and per-page SEO.",
     },
     projectIds: ["kyle-co-real-estate"],
   },
@@ -276,15 +297,15 @@ export const projects: Project[] = [
       en: "Clinic Management Platform",
     },
     description: {
-      pt: "Sistema interno de gestão médica construído do zero: pacientes, agenda, pagamentos e fluxos administrativos, com Next.js, TypeScript, Node.js, MongoDB, JWT e notificações em tempo real.",
-      en: "Internal medical management system built from scratch: patients, scheduling, payments, and administrative workflows, with Next.js, TypeScript, Node.js, MongoDB, JWT, and real-time notifications.",
+      pt: "Sistema de gestão usado no dia a dia da Clínica Liore, construído sozinho do zero: agenda, prontuário, nutrição, financeiro e estoque, com 5 papéis de acesso, 91 rotas de API e mais de 370 arquivos de teste.",
+      en: "The management system Clínica Liore runs on every day, built alone from scratch: scheduling, clinical records, nutrition, finance, and inventory, with 5 access roles, 91 API routes, and over 370 test files.",
     },
     client: {
       pt: "Liore",
       en: "Liore",
     },
-    startDate: { pt: "Mar 2026", en: "Mar 2026" },
-    endDate: { pt: "Set 2026", en: "Sep 2026" },
+    startDate: { pt: "Jul 2025", en: "Jul 2025" },
+    endDate: { pt: "Atual", en: "Present" },
     logo: "/photos/liore-emblem.avif",
     logoOnWhite: true,
     logoScale: 2,
@@ -305,30 +326,30 @@ export const projects: Project[] = [
       {
         src: "/photos/liore/dashboard.png",
         alt: {
-          pt: "Início da Liore com métricas do dia, agendamentos e aniversariantes",
-          en: "Liore home with daily metrics, today's appointments, and birthdays",
+          pt: "Início da Liore com a agenda do dia, situação de cada consulta e contato do paciente",
+          en: "Liore home with the day's appointments, visit status, and patient contact",
         },
         caption: {
-          pt: "Início, visão operacional do dia",
-          en: "Home, daily operations overview",
+          pt: "Início, agenda do dia",
+          en: "Home, the day's schedule",
         },
       },
       {
-        src: "/photos/liore/professionals.png",
+        src: "/photos/liore/overview.png",
         alt: {
-          pt: "Lista de profissionais da Liore com função, contato e vínculos",
-          en: "Liore professionals list with role, contact, and linked records",
+          pt: "Visão geral da Liore com pacientes ativos, ocupação da agenda e confirmações",
+          en: "Liore overview with active patients, schedule occupancy, and confirmations",
         },
         caption: {
-          pt: "Profissionais, equipe e funções",
-          en: "Professionals, team and roles",
+          pt: "Visão geral, métricas da clínica",
+          en: "Overview, clinic metrics",
         },
       },
       {
         src: "/photos/liore/schedule.png",
         alt: {
-          pt: "Agenda semanal da Liore pela manhã, com consultas coloridas por horário",
-          en: "Liore weekly morning calendar with color-coded appointment blocks",
+          pt: "Agenda semanal da Liore pela manhã, com consultas coloridas por situação",
+          en: "Liore weekly morning calendar with appointments colored by status",
         },
         caption: {
           pt: "Agenda, calendário da manhã",
@@ -349,8 +370,8 @@ export const projects: Project[] = [
       {
         src: "/photos/liore/patients.png",
         alt: {
-          pt: "Lista de pacientes da Liore com busca, status e paginação",
-          en: "Liore patients list with search, status, and pagination",
+          pt: "Lista de pacientes da Liore com filtros, vínculo com o médico e paginação",
+          en: "Liore patients list with filters, doctor link, and pagination",
         },
         caption: {
           pt: "Pacientes, busca e gestão",
@@ -371,12 +392,12 @@ export const projects: Project[] = [
       {
         src: "/photos/liore/profile.png",
         alt: {
-          pt: "Perfil do profissional na Liore com identificação, contato e tags de recomendação",
-          en: "Liore professional profile with identity, contact, and recommendation tags",
+          pt: "Perfil do profissional na Liore com equipe, horários de atendimento e bloqueios de agenda",
+          en: "Liore professional profile with team, clinic hours, and schedule blocks",
         },
         caption: {
-          pt: "Perfil, cadastro e tags",
-          en: "Profile, registry and tags",
+          pt: "Perfil, equipe e horários",
+          en: "Profile, team and hours",
         },
       },
       {
@@ -391,21 +412,32 @@ export const projects: Project[] = [
         },
       },
       {
-        src: "/photos/liore/meal-plan.png",
+        src: "/photos/liore/finance-overview.png",
         alt: {
-          pt: "Plano alimentar na Liore com refeições, macros e gráfico de distribuição",
-          en: "Liore meal plan with meals, macros, and a distribution chart",
+          pt: "Visão geral financeira da Liore com caixa do período, gráfico diário e formas de pagamento",
+          en: "Liore finance overview with period cash flow, daily chart, and payment methods",
         },
         caption: {
-          pt: "Plano alimentar, macros e refeições",
-          en: "Meal plan, macros and meals",
+          pt: "Financeiro, caixa do período",
+          en: "Finance, period cash flow",
+        },
+      },
+      {
+        src: "/photos/liore/inventory.png",
+        alt: {
+          pt: "Estoque da Liore com produtos, quantidades, estoque mínimo e alertas",
+          en: "Liore inventory with products, quantities, minimum stock, and alerts",
+        },
+        caption: {
+          pt: "Estoque, produtos da clínica",
+          en: "Inventory, clinic products",
         },
       },
       {
         src: "/photos/liore/modal-patient.png",
         alt: {
-          pt: "Modal de novo paciente na Liore com dados, contato e perfil",
-          en: "Liore new patient dialog with identity, contact, and profile fields",
+          pt: "Modal de novo paciente na Liore com dados, contato e perfil em etapas",
+          en: "Liore new patient dialog with identity, contact, and profile in steps",
         },
         caption: {
           pt: "Novo paciente, cadastro em etapas",
@@ -415,23 +447,12 @@ export const projects: Project[] = [
       {
         src: "/photos/liore/modal-schedule.png",
         alt: {
-          pt: "Modal de novo agendamento na Liore com tipo de consulta, situação e horário",
-          en: "Liore new appointment dialog with visit type, status, and time",
+          pt: "Modal de novo agendamento na Liore com paciente, tipo de consulta, situação e horário",
+          en: "Liore new appointment dialog with patient, visit type, status, and time",
         },
         caption: {
           pt: "Novo agendamento, consulta e horário",
           en: "New appointment, visit and time",
-        },
-      },
-      {
-        src: "/photos/liore/modal-professional.png",
-        alt: {
-          pt: "Modal de novo profissional na Liore com função, dados pessoais e contato",
-          en: "Liore new professional dialog with role, personal details, and contact",
-        },
-        caption: {
-          pt: "Novo profissional, função e dados",
-          en: "New professional, role and details",
         },
       },
       {
@@ -448,8 +469,8 @@ export const projects: Project[] = [
       {
         src: "/photos/liore/modal-record.png",
         alt: {
-          pt: "Prontuário da Liore com editor de texto sobre o resumo do paciente",
-          en: "Liore clinical record editor over the patient summary",
+          pt: "Prontuário da Liore com editor de texto e registro datado da consulta",
+          en: "Liore clinical record editor with a dated visit entry",
         },
         caption: {
           pt: "Prontuário, registro clínico",
@@ -460,44 +481,56 @@ export const projects: Project[] = [
     caseStudy: {
       overview: [
         {
-          pt: "Construí do zero o sistema interno de gestão da plataforma médica da Liore, da arquitetura ao deploy na Vercel.",
-          en: "Built Liore's internal management system for a medical platform from scratch, from architecture through deployment on Vercel.",
+          pt: "Construí sozinho o sistema de gestão que a equipe da Clínica Liore usa todos os dias, da modelagem dos dados ao deploy na Vercel: agenda, pacientes, prontuário, nutrição, financeiro e estoque em um só lugar.",
+          en: "I built, alone, the management system the Clínica Liore team uses every day, from the data model to deployment on Vercel: scheduling, patients, clinical records, nutrition, finance, and inventory in one place.",
         },
         {
-          pt: "Como único desenvolvedor, implementei backend, modelagem em MongoDB, APIs e a interface em Next.js, TypeScript e Node.js.",
-          en: "As the sole developer, I implemented the backend, MongoDB data model, APIs, and the interface with Next.js, TypeScript, and Node.js.",
+          pt: "Cada pessoa vê só o que seu papel permite. Médico, secretária (SDR), financeiro, enfermagem e administrador têm permissões próprias, e secretárias e financeiro trabalham com escopo por médico: escolhem para qual profissional estão agindo e só acessam os dados dele.",
+          en: "Everyone sees only what their role allows. Doctor, front desk (SDR), finance, nursing, and admin each have their own permissions, and front desk and finance work scoped per doctor: they pick which professional they are acting for and only reach that doctor's data.",
+        },
+        {
+          pt: "O projeto soma 813 commits e 48 pull requests, com versões publicadas para a equipe e um popup de novidades a cada release.",
+          en: "The project spans 813 commits and 48 pull requests, with versioned releases for the team and a release-notes popup on every version.",
         },
       ],
       role: {
-        pt: "Único desenvolvedor, ownership ponta a ponta da arquitetura e da entrega.",
-        en: "Sole developer with end-to-end ownership of architecture and delivery.",
+        pt: "Único desenvolvedor, do produto à infraestrutura: modelagem, APIs, interface, testes, segurança e deploy.",
+        en: "Sole developer, from product to infrastructure: data model, APIs, interface, tests, security, and deployment.",
       },
       highlights: [
         {
-          pt: "APIs para gestão de pacientes, agenda de médicos, consultas, pagamentos e fluxos administrativos.",
-          en: "APIs for patient management, doctor scheduling, appointments, payment tracking, and administrative workflows.",
+          pt: "Agenda com FullCalendar em visões de dia, semana, mês e lista, arrastar para remarcar com desfazer, bloqueios e horários de atendimento por profissional.",
+          en: "A FullCalendar schedule with day, week, month, and list views, drag to reschedule with undo, blocks, and clinic hours per professional.",
         },
         {
-          pt: "Regras de servidor para disponibilidade da agenda, validação de consultas, permissões e gestão de dados.",
-          en: "Server-side logic for scheduling availability, appointment validation, user permissions, and data management.",
+          pt: "Prontuário e nutrição: anamnese, antropometria com comparação entre avaliações, prescrições e planos alimentares montados sobre a Tabela TACO de composição de alimentos.",
+          en: "Clinical records and nutrition: anamnesis, anthropometry with side-by-side comparison, prescriptions, and meal plans built on the TACO Brazilian food composition table.",
         },
         {
-          pt: "Schemas MongoDB com Mongoose e APIs REST com autenticação JWT e controle de acesso por papel (RBAC).",
-          en: "MongoDB schemas with Mongoose and REST APIs with JWT authentication and role-based access control (RBAC).",
+          pt: "Financeiro com recebimentos, visão do caixa por período, exportação em CSV e atalho para o portal de NFS-e, e estoque com produtos, lotes, movimentações e alertas de estoque mínimo.",
+          en: "Finance with receipts, period cash-flow overview, CSV export, and a shortcut to the NFS-e invoicing portal, plus inventory with products, lots, movements, and minimum-stock alerts.",
         },
         {
-          pt: "Notificações em tempo real com Pusher e componentes reutilizáveis em Next.js e TypeScript.",
-          en: "Real-time notifications with Pusher and reusable frontend components in Next.js and TypeScript.",
+          pt: "Segurança pensada para dados de saúde: JWT em cookie, sessão que expira em 12 horas sem uso e no máximo em 30 dias (LGPD art. 46 e OWASP ASVS), log de cada tentativa de login, senhas com bcrypt e redefinição por código enviado por e-mail.",
+          en: "Security designed for health data: JWT in a cookie, sessions that expire after 12 hours idle and 30 days at most (LGPD art. 46 and OWASP ASVS), a log of every login attempt, bcrypt passwords, and reset by an emailed code.",
+        },
+        {
+          pt: "Notificações em tempo real com Pusher entre recepção, médico e financeiro, por exemplo quando o paciente chega ou uma consulta termina.",
+          en: "Real-time notifications with Pusher between front desk, doctor, and finance, for example when a patient arrives or a visit ends.",
         },
       ],
       notes: [
         {
-          pt: "Stack principal: React, Next.js, TypeScript, Node.js, MongoDB, Mongoose, JWT e Pusher. Deploy na Vercel.",
-          en: "Core stack: React, Next.js, TypeScript, Node.js, MongoDB, Mongoose, JWT, and Pusher. Deployed on Vercel.",
+          pt: "Qualidade: mais de 370 arquivos de teste com Jest e Testing Library, cobrindo rotas de API e interface, e lint e formatação automáticos a cada commit com Husky.",
+          en: "Quality: over 370 test files with Jest and Testing Library covering API routes and UI, plus automatic lint and formatting on every commit with Husky.",
         },
         {
-          pt: "Ownership da arquitetura ponta a ponta: backend, modelagem, APIs, frontend e deploy.",
-          en: "End-to-end architecture ownership: backend, data modeling, APIs, frontend, and deployment.",
+          pt: "Stack: Next.js 16, React 19, TypeScript, MongoDB com Mongoose, Zod, React Hook Form, Pusher, FullCalendar e Vercel Flags para liberar funções em beta.",
+          en: "Stack: Next.js 16, React 19, TypeScript, MongoDB with Mongoose, Zod, React Hook Form, Pusher, FullCalendar, and Vercel Flags to ship features to beta users first.",
+        },
+        {
+          pt: "Tutoriais dentro do app guiam a equipe pelos fluxos principais e acompanham cada mudança de interface.",
+          en: "In-app tutorials walk the team through the main flows and are updated with every interface change.",
         },
       ],
     },
@@ -510,62 +543,62 @@ export const projects: Project[] = [
       en: "Real Estate Website",
     },
     description: {
-      pt: "Site imobiliário construído do zero com Next.js, TypeScript e Node.js, com componentes reutilizáveis, validação, integração de APIs e regras de negócio para listagens.",
-      en: "Real estate website built from scratch with Next.js, TypeScript, and Node.js, with reusable components, validation, API integration, and business rules for property listings.",
+      pt: "Site de um corretor nos Estados Unidos, do zero em Next.js e TypeScript: portfólio de 9 negócios fechados com páginas estáticas, formulário de contato por Server Action, mapa do escritório e SEO por página.",
+      en: "A US realtor's website, built from scratch in Next.js and TypeScript: a portfolio of 9 closed deals as static pages, a Server Action contact form, an office map, and per-page SEO.",
     },
     client: {
       pt: "Kyle Real Estate",
       en: "Kyle Real Estate",
     },
     startDate: { pt: "Mai 2026", en: "May 2026" },
-    endDate: { pt: "Jun 2026", en: "Jun 2026" },
+    endDate: { pt: "Set 2026", en: "Sep 2026" },
     logo: "/photos/kyle-emblem.avif",
     logoOnWhite: true,
     logoScale: 2,
     freelance: true,
     url: "https://www.kylenrealestate.com/",
-    tags: ["Next.js", "TypeScript", "Node.js", "Tailwind CSS", "Zod"],
+    tags: ["Next.js", "TypeScript", "React", "Tailwind CSS", "Zod", "MapLibre", "Vercel"],
     caseStudy: {
       overview: [
         {
-          pt: "Construí o site da Kyle Real Estate do zero com Next.js, TypeScript e Node.js, com uma arquitetura full stack pensada para escalar.",
-          en: "Built the Kyle Real Estate website from scratch with Next.js, TypeScript, and Node.js, on a full-stack architecture meant to scale.",
+          pt: "Kyle é corretor de imóveis e precisava de um site que provasse experiência antes do primeiro contato. Construí o site sozinho, do repositório vazio ao ar.",
+          en: "Kyle is a realtor who needed a site that proves his track record before the first call. I built it alone, from an empty repository to production.",
         },
         {
-          pt: "O foco foi uma interface responsiva para quem busca imóveis, com validação, tratamento de dados, integração de APIs e regras de negócio das listagens.",
-          en: "The focus was a responsive interface for people searching for properties, with validation, data handling, API integration, and business rules for listings.",
+          pt: "Em vez de uma vitrine de anúncios sem dados, o site mostra os 9 negócios que ele já fechou, cada um com preço, data, metragem, o papel dele e a história da venda, e leva o visitante até o formulário de contato.",
+          en: "Instead of a listings page with no data behind it, the site shows the 9 deals he has closed, each with price, close date, square footage, his role, and the story of the sale, and walks the visitor to the contact form.",
         },
       ],
       role: {
-        pt: "Único desenvolvedor, ownership da arquitetura e da entrega.",
-        en: "Sole developer with ownership of architecture and delivery.",
+        pt: "Único desenvolvedor: arquitetura, interface, integrações, SEO e deploy.",
+        en: "Sole developer: architecture, interface, integrations, SEO, and deployment.",
       },
       highlights: [
         {
-          pt: "Componentes reutilizáveis e fluxos estruturados para manter o sistema escalável.",
-          en: "Reusable frontend components and structured application flows to keep the system scalable.",
+          pt: "Portfólio de 9 negócios em dados tipados, com páginas de detalhe geradas no build (generateStaticParams), servidas como HTML estático.",
+          en: "A portfolio of 9 deals as typed data, with detail pages generated at build time (generateStaticParams) and served as static HTML.",
         },
         {
-          pt: "Validação de formulários, tratamento de dados, integração de APIs e regras de negócio das listagens.",
-          en: "Form validation, data handling, API integration, and business rules for property listings.",
+          pt: "Formulário de contato por Server Action, validado com Zod no servidor, com honeypot contra spam e envio por SMTP com Nodemailer.",
+          en: "A Server Action contact form, validated with Zod on the server, with a honeypot against spam and delivery over SMTP with Nodemailer.",
         },
         {
-          pt: "Interface limpa e responsiva, pensada para quem busca imóveis.",
-          en: "Clean, responsive interface focused on people searching for properties.",
+          pt: "SEO por página: metadata com canonical, Open Graph e Twitter a partir de um único helper, sitemap com os imóveis e robots.",
+          en: "Per-page SEO: canonical, Open Graph, and Twitter metadata from one helper, plus a sitemap that includes every property and a robots file.",
         },
         {
-          pt: "Decisões de arquitetura das APIs em Node.js e do frontend em Next.js e TypeScript.",
-          en: "Architecture decisions covering Node.js API design and the Next.js and TypeScript frontend.",
+          pt: "Mapa do escritório com MapLibre GL e vídeo no hero que só toca quando visível e respeita prefers-reduced-motion.",
+          en: "An office map with MapLibre GL, and a hero video that plays only while visible and respects prefers-reduced-motion.",
         },
       ],
       notes: [
         {
-          pt: "Stack: Next.js, TypeScript, Node.js, Tailwind CSS e Zod. Deploy na Vercel.",
-          en: "Stack: Next.js, TypeScript, Node.js, Tailwind CSS, and Zod. Deployed on Vercel.",
+          pt: "Páginas: início, sobre (história, áreas atendidas e avaliação no Google), imóveis, detalhe de cada negócio, contato com FAQ, privacidade e termos.",
+          en: "Pages: home, about (story, service areas, and Google rating), properties, a page per closed deal, contact with FAQ, privacy, and terms.",
         },
         {
-          pt: "Entrega inclui páginas institucionais, formulário de contato, mapa e base de SEO.",
-          en: "Delivery includes institutional pages, a contact form, a map, and SEO foundations.",
+          pt: "Stack: Next.js 16, React 19, TypeScript, Tailwind CSS 4, Radix, Zod e MapLibre. Deploy e analytics na Vercel.",
+          en: "Stack: Next.js 16, React 19, TypeScript, Tailwind CSS 4, Radix, Zod, and MapLibre. Deployed with analytics on Vercel.",
         },
       ],
     },

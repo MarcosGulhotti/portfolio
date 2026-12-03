@@ -100,12 +100,16 @@ export const dict = {
     pathLabel: "Trajetória",
     chapters: [
       {
+        label: "Describe",
+        body: "Engenheiro Full Stack Sênior, remoto para os Estados Unidos, desde novembro de 2026. Trabalho na Describe, plataforma de operações para grupos de medicina de emergência, urgent cares e hospitais que reúne escala com IA, cálculo de folha, acompanhamento de desempenho dos profissionais e credenciamento em um só sistema.",
+      },
+      {
         label: "Liore",
-        body: "Engenheiro de Software Sênior freelance, de março a setembro de 2026. Construí do zero o sistema interno de gestão de uma plataforma médica com React, Next.js, TypeScript, Node.js e MongoDB. Desenhei APIs de pacientes, agenda de médicos, consultas, pagamentos e administração, com regras de servidor para disponibilidade, validação de consultas e permissões. Modelei os dados com Mongoose, entreguei APIs REST com JWT e controle de acesso por papel, incluí notificações em tempo real com Pusher e assumi a arquitetura até o deploy na Vercel.",
+        body: "Engenheiro de Software Sênior freelance, desde julho de 2025. Construí sozinho o sistema de gestão que a equipe da Clínica Liore usa todos os dias: agenda com visões de dia, semana, mês e lista, prontuário com anamnese, antropometria, prescrições e planos alimentares sobre a Tabela TACO, financeiro com exportação em CSV e estoque com lotes. Desenhei cinco papéis de acesso com escopo por médico, sessões e log de acesso pensados para dados de saúde (LGPD), notificações em tempo real com Pusher e mais de 370 arquivos de teste, com deploy na Vercel.",
       },
       {
         label: "Kyle Real Estate",
-        body: "Engenheiro de Software Sênior freelance, de maio a junho de 2026. Construí o site imobiliário do zero com Next.js, TypeScript e Node.js. Defini componentes reutilizáveis e fluxos da aplicação, implementei validação de formulários, tratamento de dados, integração de APIs e regras de negócio das listagens, e assumi o desenho das APIs em Node.js junto com o frontend em Next.js.",
+        body: "Engenheiro de Software Sênior freelance, de maio a setembro de 2026. Construí sozinho o site de um corretor de imóveis nos Estados Unidos com Next.js e TypeScript: um portfólio dos 9 negócios que ele fechou, com uma página estática para cada um, formulário de contato por Server Action validado com Zod, mapa do escritório com MapLibre e SEO por página com sitemap.",
       },
       {
         label: "Abercrombie & Fitch",
@@ -120,13 +124,11 @@ export const dict = {
         body: "Mentor Técnico, remoto no Brasil, de março de 2021 a maio de 2022. Liderei a mentoria de alunos full stack em JavaScript, React, Node.js e boas práticas de engenharia. Criei tarefas e projetos do zero em React, TypeScript, JavaScript, Node.js e Python, e revisei o trabalho dos alunos com foco em qualidade, lógica e legibilidade.",
       },
     ],
-    closing:
-      "Atualmente busco oportunidades como Engenheiro de Software Sênior para aplicar expertise em tecnologias web modernas e arquitetura de sistemas na construção de produtos de impacto.",
   },
   contact: {
     title: "Contato",
     intro:
-      "Busco oportunidades como Engenheiro de Software Sênior: papéis remotos, produtos e conversas sobre sistemas digitais que escalam.",
+      "Para falar sobre produto, projetos ou trabalho em conjunto: e-mail, LinkedIn ou WhatsApp.",
     email: "E-mail",
     linkedin: "LinkedIn",
     whatsapp: "WhatsApp",
